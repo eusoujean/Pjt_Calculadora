@@ -1,0 +1,13 @@
+Acesse a máquina virtual Linux Ubuntu.
+
+Acesse o diretório home, onde o arquivo está: calculadora.py .
+
+Digite os seguintes comandos na prompt do Linux:
+
+1) chmod 744 calculadora.sh ou chmod u=rw,go=r calculadora.sh
+
+2) ls -l calculadora.sh
+
+3) ./calculadora.sh
+
+PARA CONHECIMENTO: o objetivo do código é simular um tipo de calculadora que realize operações matemáticas utilizando números de entrada do(a) usuário(a).
