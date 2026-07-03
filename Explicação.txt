@@ -11,3 +11,12 @@ Digite os seguintes comandos na prompt do Linux:
 3) ./calculadora.sh
 
 PARA CONHECIMENTO: o objetivo do código é simular um tipo de calculadora que realize operações matemáticas utilizando números de entrada do(a) usuário(a).
+
+Vale ressaltar que dentro do arquivo calculadora.sh tem o código "python3 calculadora.py". Isso significa que vai executar um programa Python chamado calculadora.py usando o interpretador Python 3. 
+- python3: chama o interpretador do Python 3 instalado no sistema.
+- calculadora.py: é o arquivo do script Python que será executado.
+
+Dentro do arquivo calculadora.py consta:
+- 3 variáveis para receber os valores digitados pelo usuário.
+- Condições que permitem que o usuário escolha qual operação realizar.
+
